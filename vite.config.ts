@@ -3,5 +3,5 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()], 
-  base:"/github.com/andzanimkhawana97-SanaTech/primetech-solutions-website",
+  base:"/https://andzanimkhawana97-sanatech.github.io/primetech-solutions-website/",
 ));
